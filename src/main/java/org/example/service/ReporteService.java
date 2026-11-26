@@ -101,7 +101,7 @@ public class ReporteService {
         List<Object[]> resultados = em.createQuery(jpql, Object[].class).getResultList();
 
         if (resultados.isEmpty()) {
-            System.out.println("No hay profesores con carga académica.");
+            System.out.println("DDDDDDSDASPDOAPSFDOP");
         } else {
             System.out.println("Carga académica por profesor:");
             for (Object[] r : resultados) {
